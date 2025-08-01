@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="container">
+
+  <div class="mx-auto w-75">
+        <h1 class="text-center text-primary fw-bold mb-3">Product Management System</h1>
+        <div class="form-floating mb-3">
+            <input type="text" class="form-control" id="productName" placeholder="productName">
+            <label for="productName">Product Name</label>
+          </div>
+          <div class="form-floating mb-3">
+            <input type="text" class="form-control" id="productPrice" placeholder="productPrice">
+            <label for="productPrice">product price </label>
+          </div>
+          <div class="form-floating mb-3">
+            <input type="text" list="catList" class="form-control" id="productCat" placeholder="productCat">
+            <label for="productCat">prodcuct cat</label>
+            <datalist id="catList">
+                <option>phone</option>
+                <option >tv</option>
+                <option >electronics</option>
+                <option >tablets</option>
+              
+            </datalist>
+          </div>
+        
+          <div class="form-floating mb-3">
+            <textarea type="text" class="form-control" id="productDesc" placeholder="productDesc">
+          </textarea>
+                <label for="productDesc">product desc</label>
+          </div>
+        
+          <div class="form-floating mb-3">
+            <input type="file" class="form-control" id="productImg" placeholder="productImg">
+            <label for="productImg">Product Image</label>
+          </div>
+
+          <button id="addButton" class="btn btn-outline-primary" onclick="addProduct()">Add Product</button>
+          <button id="updateButton" class="btn btn-outline-warning d-none" onclick="updateProduct()">Update Product</button>
+
+
+        
+    </div>
+
+  </div>  
+  
+
+<div class="container">
+  <div class="w-75 mx-auto" >
+    <h2 class="text-primary my-3 text-center">Available Products</h2>
+    <div class="row" id="row">
+      
+
+
+    </div>
+  </div>
+</div>
+
+
+
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/index.js"></script>
+
+</body>
+</html>

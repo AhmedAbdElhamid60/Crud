@@ -1,0 +1,13 @@
+.form-control:focus {
+  box-shadow: none;
+  border-color: none;
+  color: none;
+}
+.form-control{
+    border: none;
+    border-bottom: 1px solid;
+    border-color: none;
+
+}
+
+textarea{resize: none;}
